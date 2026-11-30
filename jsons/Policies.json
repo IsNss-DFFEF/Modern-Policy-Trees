@@ -29,8 +29,8 @@
             {
                 "name": "Controlled Media",
                 "uniques": [
-                  "[+1 Happiness] from all [Culture] buildings",
-                  "[+1 Happiness] per [5] social policies adopted"
+                  "[+2 Happiness] from all [Culture] buildings",
+                  "[+1 Happiness] per [3] social policies adopted"
                 ],
                 "row": 1,
                 "column": 4
@@ -118,7 +118,7 @@
                 "name": "Economic Incentives",
                 "uniques": [
                   "[+6 Production, +2 Gold] from every [Customs house]",
-                  "[+2 Production, +8 Gold] from every [Manufactury]",
+                  "[+2 Production, +8 Gold] from every [Manufactory]",
                   "Comment [Unlocks Economic Incentives]"
                 ],
                 "requires": ["Immigration","Megaprojects"],
@@ -197,6 +197,7 @@
                   "[+1]% [Science] [in all cities] <for every [2] [Researched [all] Technologies]>",
                   "[+1 Culture, +1 Happiness, +1 Science] [in all cities] <for every [8] [Researched [all] Technologies]>",
                 ],
+                "requires": ["Modernizing Education"],
                 "row": 2,
                 "column": 4
             },
