@@ -12,16 +12,16 @@
                 "uniques": [
                   "[-33]% Culture cost of adopting new Policies",
                   "Comment [+10% Strength per 50 Happiness up to +100% Strength]",
-                    "[+10]% Strength <when number of [Happiness] is between [0] and [50]> <hidden from users>",
-                    "[+20]% Strength <when number of [Happiness] is between [51] and [100]> <hidden from users>",
-                    "[+30]% Strength <when number of [Happiness] is between [101] and [150]> <hidden from users>",
-                    "[+40]% Strength <when number of [Happiness] is between [151] and [200]> <hidden from users>",
-                    "[+50]% Strength <when number of [Happiness] is between [201] and [250]> <hidden from users>",
-                    "[+60]% Strength <when number of [Happiness] is between [251] and [300]> <hidden from users>",
-                    "[+70]% Strength <when number of [Happiness] is between [301] and [350]> <hidden from users>",
-                    "[+80]% Strength <when number of [Happiness] is between [351] and [400]> <hidden from users>",
-                    "[+90]% Strength <when number of [Happiness] is between [401] and [450]> <hidden from users>",
-                    "[+100]% Strength <when number of [Happiness] is above [450]> <hidden from users>",
+                    "[+10]% Strength <when number of [Happiness] is between [50] and [100]> <hidden from users>",
+                    "[+20]% Strength <when number of [Happiness] is between [101] and [150]> <hidden from users>",
+                    "[+30]% Strength <when number of [Happiness] is between [151] and [200]> <hidden from users>",
+                    "[+40]% Strength <when number of [Happiness] is between [201] and [250]> <hidden from users>",
+                    "[+50]% Strength <when number of [Happiness] is between [251] and [300]> <hidden from users>",
+                    "[+60]% Strength <when number of [Happiness] is between [301] and [350]> <hidden from users>",
+                    "[+70]% Strength <when number of [Happiness] is between [351] and [400]> <hidden from users>",
+                    "[+80]% Strength <when number of [Happiness] is between [401] and [450]> <hidden from users>",
+                    "[+90]% Strength <when number of [Happiness] is between [451] and [500]> <hidden from users>",
+                    "[+100]% Strength <when number of [Happiness] is above [500]> <hidden from users>",
                 ],
                 "row": 1,
                 "column": 2
@@ -38,6 +38,7 @@
             {
                 "name": "Social Engineering",
                 "uniques": [
+                  "[+1 Culture, +1 Production, +1 Food] [in all cities] <for every [50] [Happiness]>",
                   "Comment [Unlocks Social Engineering]"
                 ],
                 "requires": ["Totalitarianism","Controlled Media"],
@@ -48,7 +49,7 @@
                 "name": "Surveillance State",
                 "uniques": [
                   "[+1 Production, +1 Happiness] from [improved] tiles [in all cities] <within [1] tiles of a [Citadel]>",
-                  "[+4 Production, +4 Happiness] from [Citadel] tiles [in all cities]"
+                  "[+4 Production, +4 Happiness] from [Citadel] tiles [in all cities]",
                 ],
                 "requires": ["Controlled Media"],
                 "row": 2,
@@ -58,7 +59,7 @@
                 "name": "Cult of Personality",
                 "uniques": [
                   "[+12 Happiness] from all [Palace] buildings",
-                  "[+1 Culture, +1 Production, +1 Food] [in all cities] <for every [50] [Happiness]>",
+                  "[+12 Happiness] from [Landmark] tiles [in all cities]",
                 ],
                 "requires": ["Social Engineering","Surveillance State"],
                 "row": 3,
@@ -67,14 +68,16 @@
             {
                 "name": "Authority Complete",
                 "uniques": ["[+2 Culture, +2 Happiness] [in all cities]",
-                "[+2 Happiness, +2 Culture] from every [Great Improvements]"]
+                  "[+2 Culture] per [1] population [in all cities]",
+                "May buy [Great General] units for [4000] [Culture] [in all cities] at an increasing price ([1000])",
+                "May buy [Great Artist] units for [4000] [Culture] [in all cities] at an increasing price ([1000])"]
             }
         ]
     },
   {
         "name": "Development",
         "era": "Atomic era",
-        "uniques": ["[+1 Production] per [5] population [in all cities]","[-15]% construction time for [All] improvements",
+        "uniques": ["[+1 Production] per [2] population [in all cities]","[-15]% construction time for [All] improvements",
         "Only available <before adopting [Authority]>",
         "Only available <before adopting [Innovation]>",
         "[+100]% weight to this choice for AI decisions"],
@@ -91,7 +94,8 @@
             {
                 "name": "Megaprojects",
                 "uniques": [
-                  "[+67]% [Production] <upon constructing [Wonders]>",
+                  "[+2 Happiness, +2 Culture] from all [Wonder] buildings",
+                  "[+2 Happiness, +2 Culture] from every [Great Improvements]"
                 ],
                 "row": 1,
                 "column": 3
@@ -99,7 +103,7 @@
             {
                 "name": "Globalization",
                 "uniques": [
-                  "Resting point for Influence with City-States is increased by [20]",
+                  "City-State Influence recovers at twice the normal rate",
                   "[+10]% [Culture] [in all cities] <upon declaring friendship> <for [10] turns> <(modified by game speed)>",
                   "[+10]% [Gold] [in all cities] <upon declaring friendship> <for [10] turns> <(modified by game speed)>",
                   "[+10]% [Production] [in all cities] <upon declaring a defensive pact> <for [10] turns> <(modified by game speed)>",
@@ -113,6 +117,8 @@
             {
                 "name": "Economic Incentives",
                 "uniques": [
+                  "[+6 Production, +2 Gold] from every [Customs house]",
+                  "[+2 Production, +8 Gold] from every [Manufactury]",
                   "Comment [Unlocks Economic Incentives]"
                 ],
                 "requires": ["Immigration","Megaprojects"],
@@ -122,14 +128,14 @@
             {
                 "name": "Welfare State",
                 "uniques": [
-                  "[+15]% [Food] <in cities with a [Medical Lab]>",
-                  "[+15]% [Science] <in cities with a [Research Lab]>",
-                  "[+15]% [Culture] <in cities with a [Broadcast Tower]>",
-                  "[+15]% [Happiness] <in cities with a [Stadium]>",
-                  "[-3 Gold] from all [Medical Lab] buildings",
-                  "[-3 Gold] from all [Research Lab] buildings",
-                  "[-3 Gold] from all [Broadcast Tower] buildings",
-                  "[-3 Gold] from all [Stadium] buildings"
+                  "[+25]% [Food] <in cities with a [Medical Lab]>",
+                  "[+25]% [Science] <in cities with a [Research Lab]>",
+                  "[+25]% [Culture] <in cities with a [Broadcast Tower]>",
+                  "[+25]% [Happiness] <in cities with a [Stadium]>",
+                  "[-4 Gold] from all [Medical Lab] buildings",
+                  "[-4 Gold] from all [Research Lab] buildings",
+                  "[-4 Gold] from all [Broadcast Tower] buildings",
+                  "[-4 Gold] from all [Stadium] buildings"
                 ],
                 "requires": ["Globalization","Megaprojects"],
                 "row": 3,
@@ -138,14 +144,17 @@
             {
                 "name": "Development Complete",
                 "uniques": [
-                "[+1 Happiness, +1 Culture, +1 Production, +1 Food, +1 Science, -6 Gold] per [4] population [in all cities]",]
+                "[+1 Happiness, +1 Culture, +1 Production, +1 Food, +1 Science, -6 Gold] per [4] population [in all cities]",
+                "May buy [Great Merchant] units for [4000] [Culture] [in all cities] at an increasing price ([1000])",
+                "May buy [Great Engineer] units for [4000] [Culture] [in all cities] at an increasing price ([1000])",]
             }
         ]
     },
    {
         "name": "Innovation",
         "era": "Atomic era",
-        "uniques": ["[Great Scientist] is earned [33]% faster",
+        "uniques": ["[Great Scientist] is earned [50]% faster",
+          "[+1 Science] per [1] population [in all cities]",
         "Only available <before adopting [Authority]>",
         "Only available <before adopting [Development]>",
         "[+100]% weight to this choice for AI decisions"],
@@ -158,17 +167,16 @@
                   "[+1 Gold] from all [Gold] buildings",
                   "[+1 Production] from all [Production] buildings",
                   "[+1 Culture] from all [Culture] buildings",
-                  "[+20]% Great Person generation [in all cities]"
+                  "[+50]% Great Person generation [in all cities]"
                 ],
                 "row": 1,
                 "column": 1
             },
             {
-                "name": "Forgoing Ethics",
+                "name": "Rule of the Intelligentsia",
                 "uniques": [
-                  "[+10]% [Science] <in cities with a [Research Lab]>",
-                  "[+5]% [Production] <in cities with a [Research Lab]>",
-                  "[-1 Happiness, +1 Science] from all [Research Lab] buildings"
+                  "[+2 Science, +3 Happiness, +3 Culture, +2 Food] from [Academy] tiles [in all cities]",
+                  "[2] free [Great Scientist] units appear"
                 ],
                 "requires": ["Modernizing Education"],
                 "row": 2,
@@ -186,19 +194,17 @@
             {
                 "name": "Accelerationism",
                 "uniques": [
-                  "[+1 Science] per [1] population [in all cities]",
-                  "[+1 Culture, +1 Happiness, +1 Science] <for every [5] [Researched [all] Technologies]>",
-                  "[+2 Science, +3 Happiness, +3 Culture, +2 Food] from [Academy] tiles [in all cities]"
+                  "[+1]% [Science] [in all cities] <for every [2] [Researched [all] Technologies]>",
+                  "[+1 Culture, +1 Happiness, +1 Science] [in all cities] <for every [8] [Researched [all] Technologies]>",
                 ],
                 "row": 2,
                 "column": 4
             },
             {
-                "name": "Technological Utopia",
+                "name": "Call to Reason",
                 "uniques": [
                   "[-1 Faith, +1 Science] <for every [2] [[Faith] per turn]>",
-                  "[+1 Happiness, +1 Production, +2 Science] [in all cities]"
-                  
+                  "[+1 Science] <for every [4] [[Culture] per turn]>",
                 ],
                 "requires": ["Accelerationism"],
                 "row": 3,
@@ -208,7 +214,7 @@
                 "name": "Innovation Complete",
                 "uniques": [
                   "[+25]% strength for [All] military units <upon entering the [Future era]>",
-                "[3] free [Great Scientist] units appear"]
+                "May buy [Great Scientist] units for [4000] [Culture] [in all cities] at an increasing price ([1000])",
             }
         ]
     }
