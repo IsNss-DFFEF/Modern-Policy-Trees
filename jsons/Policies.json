@@ -187,7 +187,7 @@
                 "uniques": [
                   "Comment [Unlocks Unconventional Sciences]"
                 ],
-                "requires": ["Forgoing Ethics","Accelerationism"],
+                "requires": ["Rule of the Intelligentsia","Accelerationism"],
                 "row": 3,
                 "column": 3
             },
