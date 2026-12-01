@@ -118,7 +118,7 @@
                 "name": "Economic Incentives",
                 "uniques": [
                   "[+6 Production, +2 Gold] from every [Customs house]",
-                  "[+2 Production, +8 Gold] from every [Manufactory]",
+                  "[+2 Production, +6 Gold] from every [Manufactory]",
                   "Comment [Unlocks Economic Incentives]"
                 ],
                 "requires": ["Immigration","Megaprojects"],
@@ -128,14 +128,14 @@
             {
                 "name": "Welfare State",
                 "uniques": [
-                  "[+25]% [Food] <in cities with a [Medical Lab]>",
-                  "[+25]% [Science] <in cities with a [Research Lab]>",
-                  "[+25]% [Culture] <in cities with a [Broadcast Tower]>",
-                  "[+25]% [Happiness] <in cities with a [Stadium]>",
-                  "[-4 Gold] from all [Medical Lab] buildings",
-                  "[-4 Gold] from all [Research Lab] buildings",
-                  "[-4 Gold] from all [Broadcast Tower] buildings",
-                  "[-4 Gold] from all [Stadium] buildings"
+                  "[+30]% [Food] <in cities with a [Medical Lab]>",
+                  "[+30]% [Science] <in cities with a [Research Lab]>",
+                  "[+30]% [Culture] <in cities with a [Broadcast Tower]>",
+                  "[+30]% [Happiness] <in cities with a [Stadium]>",
+                  "[-5 Gold] from all [Medical Lab] buildings",
+                  "[-5 Gold] from all [Research Lab] buildings",
+                  "[-5 Gold] from all [Broadcast Tower] buildings",
+                  "[-5 Gold] from all [Stadium] buildings"
                 ],
                 "requires": ["Globalization","Megaprojects"],
                 "row": 3,
