@@ -11,17 +11,7 @@
                 "name": "Totalitarianism",
                 "uniques": [
                   "[-33]% Culture cost of adopting new Policies",
-                  "Comment [+10% Strength per 50 Happiness up to +100% Strength]",
-                    "[+10]% Strength <when number of [Happiness] is between [50] and [100]> <hidden from users>",
-                    "[+20]% Strength <when number of [Happiness] is between [101] and [150]> <hidden from users>",
-                    "[+30]% Strength <when number of [Happiness] is between [151] and [200]> <hidden from users>",
-                    "[+40]% Strength <when number of [Happiness] is between [201] and [250]> <hidden from users>",
-                    "[+50]% Strength <when number of [Happiness] is between [251] and [300]> <hidden from users>",
-                    "[+60]% Strength <when number of [Happiness] is between [301] and [350]> <hidden from users>",
-                    "[+70]% Strength <when number of [Happiness] is between [351] and [400]> <hidden from users>",
-                    "[+80]% Strength <when number of [Happiness] is between [401] and [450]> <hidden from users>",
-                    "[+90]% Strength <when number of [Happiness] is between [451] and [500]> <hidden from users>",
-                    "[+100]% Strength <when number of [Happiness] is above [500]> <hidden from users>",
+                  "[+1]% Strength <for every [Happiness]>"
                 ],
                 "row": 1,
                 "column": 2
@@ -50,6 +40,7 @@
                 "uniques": [
                   "[+1 Production, +1 Happiness] from [improved] tiles [in all cities] <within [1] tiles of a [Citadel]>",
                   "[+4 Production, +4 Happiness] from [Citadel] tiles [in all cities]",
+                  "Free [Great General] unit appears",
                 ],
                 "requires": ["Controlled Media"],
                 "row": 2,
@@ -60,6 +51,7 @@
                 "uniques": [
                   "[+12 Happiness] from all [Palace] buildings",
                   "[+12 Happiness] from [Landmark] tiles [in all cities]",
+                  "Free [Great Artist] unit appears",
                 ],
                 "requires": ["Social Engineering","Surveillance State"],
                 "row": 3,
@@ -103,6 +95,7 @@
             {
                 "name": "Globalization",
                 "uniques": [
+                  "[+5]% Strength <for every [Remaining [{Friendly} {Major}] Civilizations]>",
                   "City-State Influence recovers at twice the normal rate",
                   "[+10]% [Culture] [in all cities] <upon declaring friendship> <for [10] turns> <(modified by game speed)>",
                   "[+10]% [Gold] [in all cities] <upon declaring friendship> <for [10] turns> <(modified by game speed)>",
@@ -117,8 +110,10 @@
             {
                 "name": "Economic Incentives",
                 "uniques": [
-                  "[+6 Production, +2 Gold] from every [Customs house]",
-                  "[+2 Production, +6 Gold] from every [Manufactory]",
+                  "[+6 Production, +3 Gold] from every [Customs house]",
+                  "[+3 Production, +6 Gold] from every [Manufactory]",
+                  "Free [Great Merchant] unit appears",
+                  "Free [Great Engineer] unit appears",
                   "Comment [Unlocks Economic Incentives]"
                 ],
                 "requires": ["Immigration","Megaprojects"],
@@ -214,7 +209,7 @@
             {
                 "name": "Innovation Complete",
                 "uniques": [
-                  "[+25]% strength for [All] military units <upon entering the [Future era]>",
+                  "[+8]% Strength <for every [Era number]>"",
                 "May buy [Great Scientist] units for [4000] [Culture] [in all cities] at an increasing price ([1000])"]
             }
         ]
