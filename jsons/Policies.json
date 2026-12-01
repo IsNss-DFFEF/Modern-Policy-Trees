@@ -95,7 +95,8 @@
             {
                 "name": "Globalization",
                 "uniques": [
-                  "[+5]% Strength <for every [Remaining [{Friendly} {Major}] Civilizations]>",
+                  "[+4]% Strength <for every [Remaining [{Friendly} {Major}] Civilizations]>",
+                  "[+1]% Strength <for every [Remaining [Friendly] Civilizations]>",
                   "City-State Influence recovers at twice the normal rate",
                   "[+10]% [Culture] [in all cities] <upon declaring friendship> <for [10] turns> <(modified by game speed)>",
                   "[+10]% [Gold] [in all cities] <upon declaring friendship> <for [10] turns> <(modified by game speed)>",
